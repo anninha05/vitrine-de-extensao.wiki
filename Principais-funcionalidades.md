@@ -6,7 +6,7 @@ A plataforma pretende oferecer as seguintes funcionalidades principais:
 
 * **Detalhes do Projeto:** Ao clicar em um projeto na vitrine, o usuário é direcionado para uma página com informações detalhadas, incluindo título, coordenador, resumo, carga horária, remuneração e outras informações relevantes.
 
-* **Inscrição:** A plataforma tem um botão "Inscreva-se" que redireciona o usuário para o formulário de inscrição já existente da Pró-Reitoria de Extensão.
+* **Inscrição:** A plataforma tem um botão para o candidato se inscrever, que redireciona o usuário para o formulário de inscrição já existente da Pró-Reitoria de Extensão.
 
 * **Cadastro de Projetos:** Há uma página de cadastro para que administradores possam adicionar novos projetos à vitrine. O banco de dados do projeto inclui tabelas para **Administrador**, **Coordenador** e **Projeto**, com informações como título, tipo de bolsa, número de vagas e resumo do projeto.
 
